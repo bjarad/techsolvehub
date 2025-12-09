@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User-page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/F29D38/ios11/2x/computer-support.png">
+    
+</head>
+<body>
+    <!--navbar-->
+    <div class="navbar">
+        <div class="left">
+            <img src="https://img.icons8.com/F29D38/ios11/2x/computer-support.png" alt="TechSolveHub Logo" />
+            <div>TechSolveHub</div>
+        </div>
+        <div class="right">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="support.html">Support</a>
+        </div>
+    </div>   
+    <!--log in/Sign Up form-->
+    <div class="form-container"><h2>Sign Up / Log In as User</h2>
+    <!--Sign Up-->
+    <div>
+    <form id="signup-form" action="user_register.php" method="post">
+    <input type="email" name="email" id="email" placeholder="Email" required>
+    <input type="text"  name="username" id="username" placeholder="Username" required>
+    <input type="password" name="password" id="password" placeholder="Create Password" required>
+    <input type="password" name= "confirm_password" id="confirm_password" placeholder="Confirm Password" required>
+   <button type ="button" id="send-otp">Send OTP</button>
+   <input type="text" id="otp" name="otp" placeholder="Enter OTP" style="display: none;">
+    <input type="submit" value="Sign Up">
+</div>
+</form>
+
+<!--Login form-->
+<form id="login-form" action="user_login.php" method="post" style="display:none;">
+<input type="email" id="login-email" name="login-email" placeholder="Email" required>
+<input type="password" id="login-password" name="login-password" placeholder="Password" required>
+<input type="submit" value="Log In">
+
+</form>
+  
+       
+        
+<!--toggle link-->
+<div><p class="toggle-link" id="toggle-link" onclick="toggleForms()">Already Have an account? Log In</p></div>
+ </div>   
+<script src="user.js"></script>
+</body>
+</html>
